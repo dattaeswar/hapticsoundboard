@@ -9,3 +9,4 @@ web-build/
 *.keystore
 android/
 ios/
+.vercel
